@@ -18,7 +18,6 @@ export default function EmployeeMaintenance() {
     });
 
     
-
     const [isDisabled, setIsDisabled] = useState(true);
 
     const [employees, setEmployees] = useState<any[]>([]);
@@ -123,7 +122,6 @@ export default function EmployeeMaintenance() {
             )}
 
         </div>
-
 
         <div className="grid grid-cols-4 gap-4">   
             <button className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600" onClick={handleAdd}>Add</button>
